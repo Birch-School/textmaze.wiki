@@ -15,6 +15,6 @@ Each inside list is a room in a 2 row, 3 column grid.  The first number is the r
                 'patio :  [1,0]   'path:[1,1], 'forest' :[1,1] }` 
 
 ### For a final step, we can add some more information to each room
-` rooma = { 'kitchen':[0,0, 'The walls are painted white','flashlight'], 'hall':[0,1,'The light is not working','key] }`
+`rooms = { 'kitchen':[0,0, 'The walls are painted white','flashlight'], 'hall':[0,1,'The light is not working','key'] }`
 
 
